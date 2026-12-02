@@ -117,6 +117,7 @@ Exemplos práticos do meu trabalho, que incluem:
   </tr>
 </table><br>
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=michelmartinss&layout=compact)
+![Most Used Languages](./profile/top-langs.svg)
+
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=michelmartinss&theme=defaultk&show_icons=true)
