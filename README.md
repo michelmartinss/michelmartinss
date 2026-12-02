@@ -119,4 +119,5 @@ Exemplos práticos do meu trabalho, que incluem:
 
 ![Top Langs](https://vercel.app)
 
+
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=michelmartinss&theme=defaultk&show_icons=true)
