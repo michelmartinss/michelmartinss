@@ -117,7 +117,22 @@ Exemplos práticos do meu trabalho, que incluem:
   </tr>
 </table><br>
 
-![Most Used Languages](./profile/top-langs.svg)
+<p align="center">
+  <img height="180" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="180" src="./profile/top-langs.svg" alt="Most Used Languages" />
+</p>
+
+<div align="center">
+
+![Python](https://shields.io)
+![TypeScript](https://shields.io)
+![Go](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Jupyter](https://shields.io)
+![HTML5](https://shields.io)
+
+</div>
+
 
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=michelmartinss&theme=defaultk&show_icons=true)
