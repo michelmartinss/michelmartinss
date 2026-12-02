@@ -126,7 +126,6 @@ Exemplos práticos do meu trabalho, que incluem:
 
 <!-- LANGS:START -->
 <img src="https://img.shields.io/badge/Jupyter-53.08%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter 53.08%" />
-<img src="https://img.shields.io/badge/HTML5-41.19%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 41.19%" />
 <img src="https://img.shields.io/badge/TypeScript-3.68%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 3.68%" />
 <img src="https://img.shields.io/badge/PostgreSQL-0.97%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 0.97%" />
 <img src="https://img.shields.io/badge/Python-0.61%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 0.61%" />
