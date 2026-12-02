@@ -1,49 +1,139 @@
-# Michel Martins
-### Cientista de Dados · Machine Learning · Analytics
+## Minhas Análises na área de Data Science e Machine Learning
+Bem-vindo ao meu repositório, aqui você encontrará projetos e análises que demonstram um pouco da minha habilidade na aplicação de técnicas em Ciência de Dados e Machine Learning. 
 
-Transformo dados em decisões: do tratamento e análise exploratória à modelagem preditiva e à entrega em dashboards, com foco em soluções que escalam e geram valor rápido.
+Exemplos práticos do meu trabalho, que incluem:
 
----
+ - **Análises Exploratórias de Dados:** Visualizações e interpretações de conjuntos de dados para extrair insights significativos e orientar futuras análises;
+ - **Processamento e Limpeza de Dados:** Preparação e transformação de dados brutos em formatos úteis para análise, assegurando a qualidade e a integridade dos dados;
+ - **Modelagem Preditiva:** Utilização de várias técnicas de Machine Learning para prever tendências e padrões em dados, ajudando na tomada de decisões baseadas em evidências;
+ - **Otimização de Algoritmos:** Ajuste fino de modelos para alcançar a melhor performance, equilibrando complexidade e precisão.
+ 
+## Meus Repositórios
 
-## Stack
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Dashboard_E-commerce_PowerBI">
+        <img src="https://github.com/michelmartinss/dashboard-e-commerce-power-bi/assets/31022049/33194125-c08a-4626-bd0d-bb1fd5d6dd36" width="100">
+      </a>
+    </td>
+    <td>
+      Dashboard de E-commerce
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Dashborad_Indicadores_PowerBI">
+        <img src="https://github.com/michelmartinss/Dashborad_Indicadores_PowerBI/assets/31022049/14a418e7-3466-4e8e-a682-05b23cd164b5" width="100">
+      </a>
+    </td>
+    <td>
+      Dashboard para monitoramento de Indicadores
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Data_Preparation">
+        <img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/11b5ab02-d1df-41a8-aa86-19ddb1a764e4" width="100">
+       </a>
+    </td>
+    <td>
+      Data Preparation
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Regressao_Linear_Marketing">
+        <img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/1b2a1e41-3e6f-48bd-a232-6bd8c13500ed" width="90">
+       </a>
+    </td>
+    <td>
+      Modelo de Regressão Linear para marketing
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Prevendo_Churn">
+        <img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/02dfc748-b82b-4e6a-8cb6-e3da14940419" width="90">
+      </a>
+    </td>
+    <td>
+      Prevendo Churn
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/Clustering_metricas_RFM">
+        <img src="https://github.com/michelmartinss/Clustering_metricas_RFM/assets/31022049/f107b00a-8dc2-43c1-b91d-949c2639c78d" width="90">
+      </a>
+    </td>
+    <td>
+      Clustering de Métricas RFM
+  </tr>
+   <tr>
+    <td>
+      <a href="https://github.com/michelmartinss/analise_imoveis">
+        <img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/4d63f39b-a6ba-4631-8356-bba1a740b5a1" width="90">
+      </a>
+    </td>
+    <td>
+      Análise de Imóveis
+  </tr>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+  
+</table>
 
-## O que eu faço
 
-| Área | Entregas |
-|---|---|
-| **Análise Exploratória** | Visualizações e interpretações que geram insights e orientam decisões |
-| **Preparação de Dados** | Limpeza e transformação de dados brutos com qualidade e integridade |
-| **Modelagem Preditiva** | Regressão, classificação e clusterização aplicadas a negócio |
-| **Otimização de Modelos** | Ajuste fino equilibrando performance, complexidade e precisão |
-| **BI e Dashboards** | Indicadores e painéis para acompanhamento de resultados |
 
-## Projetos em destaque
+### Tecnologias e Frameworks 
 
-| Projeto | Descrição |
-|---|---|
-| [**Prevendo Churn**](https://github.com/michelmartinss/Prevendo_Churn) | Modelo preditivo para antecipar o cancelamento de clientes |
-| [**Clustering de Métricas RFM**](https://github.com/michelmartinss/Clustering_metricas_RFM) | Segmentação de clientes por Recência, Frequência e Valor |
-| [**Regressão Linear para Marketing**](https://github.com/michelmartinss/Regressao_Linear_Marketing) | Modelagem do impacto de investimentos em marketing |
-| [**Análise de Imóveis**](https://github.com/michelmartinss/analise_imoveis) | Análise exploratória do mercado imobiliário |
-| [**Data Preparation**](https://github.com/michelmartinss/Data_Preparation) | Pipeline de preparação e limpeza de dados |
-| [**Dashboard de E-commerce**](https://github.com/michelmartinss/Dashboard_E-commerce_PowerBI) | Painel em Power BI com indicadores de vendas |
-| [**Dashboard de Indicadores**](https://github.com/michelmartinss/Dashborad_Indicadores_PowerBI) | Painel em Power BI para monitoramento de indicadores |
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="text-align: center;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/d71cd45d-63d0-49fb-9ea6-af1d025e1228" width="120"></td>
+    <td style="text-align: center;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/212552ef-940a-47f8-a14e-c993277505ef" width="120"></td>
+    <td style="text-align: center;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/d5ecfb15-b035-4c27-b2d7-7a678bd02a5e" width="120"></td>
+  </tr>
+</table>
 
-## GitHub em números
+#### Linguagens, Bibliotecas, Ferramentas e Ambientes
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="text-align: center;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/95dc35b8-f655-4c0e-892b-b3713a1e2421" width="40"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/64ad5af2-4a51-4587-b385-c3e5df20e4e4" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/1818bf1d-2f92-467b-afae-6af653625578" width="80"></td>
+     <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/46185c0c-fec9-47f8-899e-af122a2ce32e" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/245c6aa4-52a4-452e-b29b-ef1d73b50524" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/f35d0fa5-f95d-4d45-a4b7-e4b699fb328e" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/4fd8096c-5f0a-4c63-a598-f785b19e6e5e" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/be07569d-08a8-44d3-9962-1ffb48cd08d4" width="90"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/e5b9f41b-49d1-487d-abea-4a8936ca487e" width="40"></td>
+  </tr>
+  <tr style="text-align: center;">
+    <td style="border:none;"><img src="https://github.com/michelmartinss/Regressao_Linear_Marketing/assets/31022049/37619a9d-a66a-4c49-a4c4-3f3a0571e3c4" width="40"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/6e1b2374-6f67-41f8-be11-7c96c0fe667f" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/90436afa-6a0a-44c9-a79a-c92db876daa0" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/95b4f29b-3dfd-4fd5-82b0-5284c2b9930a" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/875763e0-7080-433b-8411-03c7c10b74a5" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/da2d056d-86c8-4015-9775-d34e06f3bfb4" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/ee10c5f5-f43a-47f7-a18e-6ea3d4db8b5d" width="80"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/3aa8fddd-5a35-4c15-8ee9-8551769a1fd7" width="90"></td>
+    <td style="border:none;"><img src="https://github.com/michelmartinss/michelmartinss/assets/31022049/ad6850a1-382d-4079-be7b-98ed8f685b49" width="40"></td>
+  </tr>
+</table><br>
 
-![GitHub Stats](./profile/stats.svg) ![Linguagens mais usadas](./profile/top-langs.svg)
+<p align="center">
+  <img height="180" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="180" src="./profile/top-langs.svg" alt="Most Used Languages" />
+</p>
 
-![Snake](https://raw.githubusercontent.com/michelmartinss/michelmartinss/output/github-snake.svg#gh-light-mode-only)
-![Snake](https://raw.githubusercontent.com/michelmartinss/michelmartinss/output/github-snake-dark.svg#gh-dark-mode-only)
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+
+</div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/michelmartinss/michelmartinss/output/github-snake.svg#gh-light-mode-only" alt="Snake" />
+  <img src="https://raw.githubusercontent.com/michelmartinss/michelmartinss/output/github-snake-dark.svg#gh-dark-mode-only" alt="Snake" />
+</p>
