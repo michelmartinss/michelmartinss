@@ -125,12 +125,12 @@ Exemplos práticos do meu trabalho, que incluem:
 <div align="center">
 
 <!-- LANGS:START -->
-<img src="https://img.shields.io/badge/Jupyter-52.13%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter 52.13%" />
-<img src="https://img.shields.io/badge/HTML5-40.46%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 40.46%" />
-<img src="https://img.shields.io/badge/TypeScript-4.78%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 4.78%" />
-<img src="https://img.shields.io/badge/Python-1.23%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 1.23%" />
-<img src="https://img.shields.io/badge/PostgreSQL-0.95%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 0.95%" />
-<img src="https://img.shields.io/badge/Go-0.45%25-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go 0.45%" />
+<img src="https://img.shields.io/badge/Jupyter-51.29%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter 51.29%" />
+<img src="https://img.shields.io/badge/HTML5-40.11%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 40.11%" />
+<img src="https://img.shields.io/badge/TypeScript-5.57%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5.57%" />
+<img src="https://img.shields.io/badge/Python-1.25%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 1.25%" />
+<img src="https://img.shields.io/badge/PostgreSQL-0.94%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 0.94%" />
+<img src="https://img.shields.io/badge/JavaScript-0.83%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 0.83%" />
 <!-- LANGS:END -->
 
 </div>
