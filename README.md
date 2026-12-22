@@ -125,12 +125,12 @@ Exemplos práticos do meu trabalho, que incluem:
 <div align="center">
 
 <!-- LANGS:START -->
-<img src="https://img.shields.io/badge/Jupyter-51.05%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter 51.05%" />
+<img src="https://img.shields.io/badge/Jupyter-51.04%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter 51.04%" />
 <img src="https://img.shields.io/badge/HTML5-39.92%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 39.92%" />
 <img src="https://img.shields.io/badge/TypeScript-6.00%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 6.00%" />
 <img src="https://img.shields.io/badge/Python-1.25%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 1.25%" />
 <img src="https://img.shields.io/badge/PostgreSQL-0.93%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 0.93%" />
-<img src="https://img.shields.io/badge/JavaScript-0.84%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 0.84%" />
+<img src="https://img.shields.io/badge/JavaScript-0.85%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 0.85%" />
 <!-- LANGS:END -->
 
 </div>
